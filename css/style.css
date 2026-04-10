@@ -30,7 +30,7 @@ html {
   scroll-behavior: smooth;
 }
 
-.our p {
+/* .our p {
   font-family: "Chakra Petch", sans-serif;
   font-weight: 700;
   position: relative;
@@ -41,8 +41,9 @@ html {
   height: 2px;
   background: linear-gradient(to left, #c6ff00, transparent);
   position: absolute;
-  top: 11px;
-  left: 400px;
+  top: 50%;
+  left: 100%;
+  transform: translatex(-50%);
 }
 
 .our .Build::before {
@@ -53,7 +54,71 @@ html {
   position: absolute;
   top: 11px;
   right: 400px;
+} */
+
+
+
+
+.our p {
+  font-family: "Chakra Petch", sans-serif;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
 }
+
+/* الخط اليمين */
+.our .Build::after {
+  content: "";
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(to left, transparent, #c6ff00);
+  position: absolute;
+  top: 50%;
+  left: 100%;
+  margin-left: 10px;
+  transform: translateY(-50%);
+}
+
+/* الخط الشمال */
+.our .Build::before {
+  content: "";
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #c6ff00);
+  position: absolute;
+  top: 50%;
+  right: 100%;
+  margin-right: 10px;
+  transform: translateY(-50%);
+}
+
+
+@media (max-width: 576px) {
+  .our .Build::after,
+  .our .Build::before {
+    width: 40px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* From Uiverse.io by adeladel522 */
 .my-btn {
