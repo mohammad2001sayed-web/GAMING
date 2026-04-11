@@ -30,34 +30,6 @@ html {
   scroll-behavior: smooth;
 }
 
-/* .our p {
-  font-family: "Chakra Petch", sans-serif;
-  font-weight: 700;
-  position: relative;
-}
-.our .Build::after {
-  content: "";
-  width: 80px;
-  height: 2px;
-  background: linear-gradient(to left, #c6ff00, transparent);
-  position: absolute;
-  top: 50%;
-  left: 100%;
-  transform: translatex(-50%);
-}
-
-.our .Build::before {
-  content: "";
-  width: 80px;
-  height: 2px;
-  background: linear-gradient(to right, #c6ff00, transparent);
-  position: absolute;
-  top: 11px;
-  right: 400px;
-} */
-
-
-
 
 .our p {
   font-family: "Chakra Petch", sans-serif;
@@ -347,7 +319,7 @@ html {
   border-radius: 20px;
   padding: 10px;
   position: absolute;
-  bottom: 10px;
+  bottom: 30px;
   left: 10px;
   opacity: 0;
   transition: 0.3s;
@@ -362,7 +334,7 @@ html {
   padding: 5px 9px;
   width: fit-content;
   position: absolute;
-  top: 10px;
+  top: 40px;
   left: 20px;
   opacity: 0;
   transition: 0.3s;
@@ -376,7 +348,7 @@ html {
   padding: 5px 9px;
   width: fit-content;
   position: absolute;
-  top: 10px;
+  top: 40px;
   left: 35%;
   opacity: 0;
   transition: 0.3s;
@@ -481,4 +453,294 @@ html {
     color: black;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+.all{
+  position: relative;
+  overflow: hidden;
+}
+
+
+.all::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right,transparent,#c9fe1c77, transparent);
+}
+
+
+/* .slider::after {
+  content: "";
+  position: absolute;
+  top: 1000px;
+  left: 100px;
+  width: 10px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #c9fe1c77, transparent);
+
+} */
+
+.slider-b {
+  border-top: 2px solid  var(--main-color) ;
+  width: 50%;
+ margin: 10px auto;
+}
+
+.slider {
+  position: relative;
+  
+  overflow: hidden;
+  width: 100%;
+}
+
+.slide-track {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.slide-track img {
+  width: 120px;
+  border-radius: 10px;
+}
+
+/* الحركة */
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-40%);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+.slider-2 {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slide-track-2 {
+  display: flex;
+  gap: 20px;
+  width: max-content;
+  animation: scrol 20s linear infinite;
+}
+
+.slide-track-2 img {
+  width: 120px;
+  border-radius: 10px;
+}
+
+/* الحركة */
+@keyframes scrol {
+  0% {
+    transform: translateX(-40%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
 /***** End Section 3 *****/
+
+
+
+
+
+
+
+
+
+
+
+/***** Section 4 *****/
+
+
+
+.ittem{
+  position: relative;
+  overflow: hidden;
+  border-radius: 30px;
+}
+.ittem img {
+  filter: grayscale(100%) brightness(0.8);
+  transition: 2s;
+}
+
+.team-all:hover .ittem img {
+  filter: grayscale(0%) brightness(1);
+  
+}
+
+.overlay{
+position: absolute;
+inset: 0;
+background-color:rgba(255, 255, 255, 0.1);
+filter: grayscale(100);
+transform: translateY(0);
+transition: 1s;
+}
+.team-all:hover .overlay{
+  opacity: 0;
+  transform: translateY(-100%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.team-all .contant-player {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: rgb(255, 255, 255)
+;
+  position: absolute;
+  top: 50%;
+}
+
+
+
+
+.team-all .contant-player .player-1{
+font-size: .625rem;
+font-weight: 400;
+} 
+
+
+.team-all .contant-player .player-2{
+  font-size: .75rem;
+  font-weight: 500;
+  color:oklch(0.707 0.022 261.325)
+;
+}
+.span-img{
+  position: absolute;
+  bottom: 60px;
+  right: -10px;
+  transform: rotate(90deg);
+}
+
+/***** End Section 4 *****/
+
+
+
+
+
+/***** Section 5 *****/ 
+
+
+
+
+
+
+
+
+
+
+
+.CONTACT{
+  background-color: #0F1624;
+}
+
+
+.CONTACT .Location{
+  background-color: #1E2939;
+  margin-bottom: 20px;
+}
+.CONTACT .Location p{
+  font-size:12px;
+  font-weight: 400;
+}
+
+.CONTACT .Location .Location-i{
+  background-color:var(--main-color);
+  width: 70px;
+  height: 70px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-size: 1.375rem;
+  /* margin-left: 20px; */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/***** End Section 5 *****/
+
+
+
+
+
+
+
+
+
+
+
+
