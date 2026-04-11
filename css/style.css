@@ -715,7 +715,34 @@ font-weight: 400;
   align-items: center;
   color: black;
   font-size: 1.375rem;
-  /* margin-left: 20px; */
+  margin-left: 20px;
+}
+.CONTACT .Location.loc-btn{
+  background-color: var(--main-color);
+  color: black;
+}
+
+
+.media-i{
+  display: flex;
+  gap: 20px;
+  font-size: 1.25rem;
+}
+.media-i > div{
+  background-color: black;
+  color: var(--main-color);
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+
+.media-i > div:hover{
+  background-color: rgba(0, 0, 0, 0.564);
 }
 
 
@@ -725,6 +752,12 @@ font-weight: 400;
 
 
 
+
+
+.sign-in{
+  background-color: #1E2939;
+  border-radius: 20px;
+}
 
 
 
