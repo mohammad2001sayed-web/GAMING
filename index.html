@@ -762,68 +762,202 @@
               </div>
             </div>
           </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
           <div class="col col-sm-12 col-lg-6">
-            <div class="sign-in">
-              <h3>Send us a Message</h3>
-<div class="row g-2">
-  <div class="col-md">
-    <label for="floatingInputGrid">First Name</label>
-    <div class="form-floating">
-      <input type="text" class="form-control" id="floatingInputGrid" placeholder="your frist name">
-    </div>
-  </div>
-  <div class="col-md">
-    <label for="floatingInputGrid">Last Name</label>
-    <div class="form-floating">
-      <input type="text" class="form-control" id="floatingInputGrid" placeholder="your frist name">
-    </div>
-  </div>
-</div>
-            </div>
+            <form>
+              <div class="sign-in Location p-5 rounded-4">
+                <h3>Send us a Message</h3>
+                <div class="row g-2">
+                  <div class="col-lg">
+                    <div class="">
+                      <label class="pt-4" for="f-name">First Name</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="f-name"
+                        placeholder="your first name"
+                        name="f-name"
+                      />
+                    </div>
+                  </div>
+                  <div class="col-md">
+                    <div class="">
+                      <label class="pt-4" for="l-name">Last Name</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="l-name"
+                        placeholder="your last name"
+                        name="l-name"
+                      />
+                    </div>
+                  </div>
+                  <div class="py-3">
+                    <label for="mail">Email Address</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="mail"
+                      placeholder="enter your email"
+                      name="mail"
+                    />
+                  </div>
+                  <label for="subject">Subject</label>
+                  <select
+                    class="form-select-lg mb-3 fs-6"
+                    aria-label="Large select example"
+                    name="shose"
+                  >
+                    <option selected disabled>lnquiry General</option>
+                    <option value="Support Tournament">
+                      Support Tournament
+                    </option>
+                    <option value="lssue Technical">lssue Technical</option>
+                    <option value="Partnership">Partnership</option>
+                    <option value="Request Media">Request Media</option>
+                  </select>
+                  <div class="mb-3">
+                    <label for="coment" class="form-label">message</label>
+                    <textarea
+                      class="form-control"
+                      id="coment"
+                      rows="5"
+                      placeholder="Tell us how we can help you..."
+                      name="coment"
+                    ></textarea>
+                  </div>
+
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      value="Subscribe to our newsletter for gaming updates"
+                      id="checkDefault"
+                      name="subscribe"
+                    />
+                    <label
+                      class="form-check-label text-secondary"
+                      for="checkDefault"
+                    >
+                      Subscribe to our newsletter for gaming updates
+                    </label>
+                  </div>
+                  <button
+                    class="my-btn main-bg fw-bold rounded-3 text-black px-4 py-2 fs-5"
+                    type="submit"
+                  >
+                    send masage
+                  </button>
+                </div>
+                <div
+                  class="d-flex align-items-center justify-content-evenly py-4 my-3 border-top"
+                >
+                  <div class="text-center">
+                    <h5 class="main-color">24/7</h5>
+                    <p>Support Available</p>
+                  </div>
+                  <div class="text-center">
+                    <h5 class="main-color"><1hr</h5>
+                    <p>Average Response</p>
+                  </div>
+                </div>
+              </div>
+            </form>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ========== End Section 5 ========== -->
+
+    <!-- ========== Start footer  ========== -->
+
+    <footer class="footer-end bg-black py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-sm-6 col-lg-3">
+            <div>
+              <a class="no-pointer caroselfw-bold fs-4 main-color" href="#"
+                ><span class="me-2"><i class="fa-solid fa-gamepad"></i></span
+                >GameArena</a
+              >
+              <p class="py-2">
+                The ultimate destination for competitive gaming, esports
+                tournaments, and gaming community.
+              </p>
+
+              <div
+                class="icon-footer fs-5 d-flex gap-3 align-items-center my-4"
+              >
+                <a target="_blank" href="https://www.youtube.com/">
+                  <i class="fa-brands fa-youtube"></i
+                ></a>
+                <a target="_blank" href="https://www.facebook.com/">
+                  <i class="fa-brands fa-facebook"></i
+                ></a>
+                <a target="_blank" href="https://www.twitter.com/">
+                  <i class="fa-brands fa-twitter"></i
+                ></a>
+                <a target="_blank" href="https://www.instagram.com/">
+                  <i class="fa-brands fa-instagram"></i
+                ></a>
+                <a target="_blank" href="https://www.twitch.tv/">
+                  <i class="fa-brands fa-twitch"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-3">
+            <div>
+              <h3>Games</h3>
+              <ul>
+                <a href="#GAMES"> <li>VALORANT</li> </a>
+                <a href="#GAMES"> <li>League of Legends</li> </a>
+                <a href="#GAMES"> <li>CS:GO</li> </a>
+                <a href="#GAMES"> <li>Apex Legends</li> </a>
+              </ul>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div>
+              <h3>Tournaments</h3>
+              <ul>
+                <li>Upcoming Events</li>
+                <li>Rankings</li>
+                <li>Results</li>
+                <li>Live Matches</li>
+                <li>Schedule</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div>
+              <h3>Support</h3>
+              <ul>
+                <li>Help Center</li>
+                <li>Bug Reports</li>
+                <li>Feature Requests</li>
+                <li>Community Guidelines</li>
+                <li>Contact Us</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="row py-3 border-top">
+          <div class="col-sm-12 col-lg-6">
+            <p>© 2025 GameArena. All rights reserved.</p>
+          </div>
+          <div class="col-sm-12 col-lg-6 d-flex gap-4 mb-2">
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ========== End footer  ========== -->
 
     <script src="./js/bootstrap.bundle.min.js"></script>
   </body>

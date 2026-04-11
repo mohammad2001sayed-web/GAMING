@@ -30,7 +30,6 @@ html {
   scroll-behavior: smooth;
 }
 
-
 .our p {
   font-family: "Chakra Petch", sans-serif;
   font-weight: 700;
@@ -64,33 +63,12 @@ html {
   transform: translateY(-50%);
 }
 
-
 @media (max-width: 576px) {
   .our .Build::after,
   .our .Build::before {
     width: 40px;
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 /* From Uiverse.io by adeladel522 */
 .my-btn {
@@ -409,8 +387,7 @@ html {
   position: relative;
   overflow: hidden;
   position: relative;
-    transition: 0.3s;
-
+  transition: 0.3s;
 }
 
 .More .row .Development.game-pc::before {
@@ -424,7 +401,7 @@ html {
   border-right: 20px solid transparent;
   opacity: 0;
   transition: 0.4s;
-   transform: translate(-10px,-10px);
+  transform: translate(-10px, -10px);
 }
 .More .row .Development.game-pc::after {
   content: "";
@@ -437,7 +414,7 @@ html {
   border-left: 20px solid transparent;
   opacity: 0;
   transition: 0.4s;
-   transform: translate(10px,10px);
+  transform: translate(10px, 10px);
 }
 
 .More .row .Development.game-pc:hover::after,
@@ -454,22 +431,10 @@ html {
   }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-.all{
+.all {
   position: relative;
   overflow: hidden;
 }
-
 
 .all::after {
   content: "";
@@ -478,9 +443,8 @@ html {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(to right,transparent,#c9fe1c77, transparent);
+  background: linear-gradient(to right, transparent, #c9fe1c77, transparent);
 }
-
 
 /* .slider::after {
   content: "";
@@ -494,14 +458,14 @@ html {
 } */
 
 .slider-b {
-  border-top: 2px solid  var(--main-color) ;
+  border-top: 2px solid var(--main-color);
   width: 50%;
- margin: 10px auto;
+  margin: 10px auto;
 }
 
 .slider {
   position: relative;
-  
+
   overflow: hidden;
   width: 100%;
 }
@@ -527,15 +491,6 @@ html {
     transform: translateX(-40%);
   }
 }
-
-
-
-
-
-
-
-
-
 
 .slider-2 {
   overflow: hidden;
@@ -564,33 +519,11 @@ html {
   }
 }
 
-
-
-
-
-
-
-
-
-
-
 /***** End Section 3 *****/
-
-
-
-
-
-
-
-
-
-
 
 /***** Section 4 *****/
 
-
-
-.ittem{
+.ittem {
   position: relative;
   overflow: hidden;
   border-radius: 30px;
@@ -602,70 +535,40 @@ html {
 
 .team-all:hover .ittem img {
   filter: grayscale(0%) brightness(1);
-  
 }
 
-.overlay{
-position: absolute;
-inset: 0;
-background-color:rgba(255, 255, 255, 0.1);
-filter: grayscale(100);
-transform: translateY(0);
-transition: 1s;
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  filter: grayscale(100);
+  transform: translateY(0);
+  transition: 1s;
 }
-.team-all:hover .overlay{
+.team-all:hover .overlay {
   opacity: 0;
   transform: translateY(-100%);
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .team-all .contant-player {
   font-size: 1.25rem;
   font-weight: 700;
-  color: rgb(255, 255, 255)
-;
+  color: rgb(255, 255, 255);
   position: absolute;
   top: 50%;
 }
 
-
-
-
-.team-all .contant-player .player-1{
-font-size: .625rem;
-font-weight: 400;
-} 
-
-
-.team-all .contant-player .player-2{
-  font-size: .75rem;
-  font-weight: 500;
-  color:oklch(0.707 0.022 261.325)
-;
+.team-all .contant-player .player-1 {
+  font-size: 0.625rem;
+  font-weight: 400;
 }
-.span-img{
+
+.team-all .contant-player .player-2 {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: oklch(0.707 0.022 261.325);
+}
+.span-img {
   position: absolute;
   bottom: 60px;
   right: -10px;
@@ -674,38 +577,23 @@ font-weight: 400;
 
 /***** End Section 4 *****/
 
+/***** Section 5 *****/
 
-
-
-
-/***** Section 5 *****/ 
-
-
-
-
-
-
-
-
-
-
-
-.CONTACT{
-  background-color: #0F1624;
+.CONTACT {
+  background-color: #0f1624;
 }
 
-
-.CONTACT .Location{
-  background-color: #1E2939;
+.CONTACT .Location {
+  background-color: #1e2939;
   margin-bottom: 20px;
 }
-.CONTACT .Location p{
-  font-size:12px;
+.CONTACT .Location p {
+  font-size: 12px;
   font-weight: 400;
 }
 
-.CONTACT .Location .Location-i{
-  background-color:var(--main-color);
+.CONTACT .Location .Location-i {
+  background-color: var(--main-color);
   width: 70px;
   height: 70px;
   margin: 0 auto;
@@ -717,18 +605,17 @@ font-weight: 400;
   font-size: 1.375rem;
   margin-left: 20px;
 }
-.CONTACT .Location.loc-btn{
+.CONTACT .Location.loc-btn {
   background-color: var(--main-color);
   color: black;
 }
 
-
-.media-i{
+.media-i {
   display: flex;
   gap: 20px;
   font-size: 1.25rem;
 }
-.media-i > div{
+.media-i > div {
   background-color: black;
   color: var(--main-color);
   width: 50px;
@@ -740,40 +627,46 @@ font-weight: 400;
   cursor: pointer;
 }
 
-
-.media-i > div:hover{
+.media-i > div:hover {
   background-color: rgba(0, 0, 0, 0.564);
 }
 
-
-
-
-
-
-
-
-
-
-.sign-in{
-  background-color: #1E2939;
+.sign-in {
+  background-color: #1e2939;
   border-radius: 20px;
 }
 
+.sign-in input,
+select,
+textarea {
+  background-color: #364153 !important;
+}
 
-
-
-
+textarea {
+  resize: none;
+}
 
 /***** End Section 5 *****/
 
+/***** footer *****/
 
+.footer-end .icon-footer i:hover {
+  cursor: pointer;
+  color: var(--main-color);
+}
 
+.footer-end ul li {
+  padding-block: 10px;
+  color: #99a1af;
+  cursor: pointer;
+}
 
+.footer-end ul li:hover {
+  color: var(--main-color);
+}
 
+.footer-end a:hover {
+  color: var(--main-color);
+}
 
-
-
-
-
-
-
+/***** End footer *****/
