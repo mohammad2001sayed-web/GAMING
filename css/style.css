@@ -441,6 +441,13 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
   width: 250px;
   height: 260px;
 }
+@media screen and (max-width: 768px) {
+  .More .row .Development {
+    width: 100%;
+    height: auto;
+  }
+  
+}
 
 .More .row .Development .moro-i {
   background-color: #1e2939;
