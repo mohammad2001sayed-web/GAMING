@@ -1,3 +1,5 @@
+/***** gloobal *****/
+
 :root {
   --main-color: #cbfe1c;
   --main-bg: #cbfe1c;
@@ -37,7 +39,6 @@ html {
   display: inline-block;
 }
 
-/* الخط اليمين */
 .our .Build::after {
   content: "";
   width: 60px;
@@ -50,7 +51,6 @@ html {
   transform: translateY(-50%);
 }
 
-/* الخط الشمال */
 .our .Build::before {
   content: "";
   width: 60px;
@@ -105,7 +105,7 @@ html {
   background-image: linear-gradient(
     100deg,
     rgba(255, 255, 255, 0) 30%,
-    rgba(255, 255, 255, 0.8),
+    rgba(255, 255, 255, 0.947),
     rgba(255, 255, 255, 0) 70%
   );
   top: 0;
@@ -126,9 +126,9 @@ html {
     left: 100%;
   }
 }
+/***** End gloobal *****/
 
-
-/***** vavbar *****/
+/***** navbar *****/
 .my-nav {
   background-color: #0b0e13;
   font-family: "Chakra Petch", sans-serif;
@@ -136,28 +136,7 @@ html {
 .my-nav .navbar-collapse .nav-item .nav-link:hover {
   color: var(--main-color);
 }
-.my-nav .nav-item .active{
-  color: var(--main-color) !important;
-}
-
-.my-nav .my-icon i {
-  cursor: pointer;
-  color: white;
-}
-
-.my-nav .my-icon i:hover {
-  color: var(--main-color);
-}
-.my-nav .no-pointer {
-  cursor: default;
-}
-
-/***** vavbar *****/
-.my-nav {
-  background-color: #0b0e13;
-  font-family: "Chakra Petch", sans-serif;
-}
-.my-nav .navbar-collapse .nav-item .nav-link:hover {
+.my-nav .nav-item .active {
   color: var(--main-color);
 }
 
@@ -173,7 +152,27 @@ html {
   cursor: default;
 }
 
-/***** End vavbar *****/
+.my-nav {
+  background-color: #0b0e13;
+  font-family: "Chakra Petch", sans-serif;
+}
+.my-nav .navbar-collapse .nav-item .nav-link:hover {
+  color: var(--main-color);
+}
+
+.my-nav .my-icon i {
+  cursor: pointer;
+  color: white;
+}
+
+.my-nav .my-icon i:hover {
+  color: var(--main-color);
+}
+.my-nav .no-pointer {
+  cursor: default;
+}
+
+/***** End navbar *****/
 
 /***** header *****/
 
@@ -188,23 +187,9 @@ html {
 }
 
 .home h1 {
-  font-size:clamp(2.1875rem, 5vw, 4rem);
+  font-size: clamp(2.1875rem, 5vw, 4rem);
   font-weight: 700;
 }
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
 
 .home .gamers {
   color: rgba(255, 255, 255, 0.788);
@@ -306,7 +291,7 @@ html {
   top: 20px;
   left: 20px;
   opacity: 0;
-  transition: 0.4s ;
+  transition: 0.4s;
 }
 .span-2 {
   font-size: 0.75rem;
@@ -334,7 +319,8 @@ html {
   transform: translateY(20px);
 }
 
-.span-1 ,.span-2 {
+.span-1,
+.span-2 {
   transform: translateY(-20px);
 }
 
@@ -344,14 +330,17 @@ html {
   border-radius: 30px;
   position: relative;
 }
-.tap::after{
+.tap::after {
   content: "";
   position: absolute;
-bottom: 0; 
- width: 100%;
+  bottom: 0;
+  width: 100%;
   height: 30%;
-  background: #EDDD53;
-background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0.479) 50%);
+  background: #eddd53;
+  background: linear-gradient(
+    rgba(237, 221, 83, 0.484) 50%,
+    rgba(237, 221, 83, 0.479) 50%
+  );
   opacity: 0;
   border-radius: 20px;
 }
@@ -364,8 +353,6 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
 }
 .col-lg-4:hover .tap img {
   transform: scale(1.1);
-
-
 }
 .tap:hover {
   border: 2px solid var(--main-color);
@@ -381,7 +368,7 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
   height: 50px;
   border-radius: 50%;
   background: transparent;
-  border: 2px solid rgba(255,255,255,0.3);
+  border: 2px solid rgba(255, 255, 255, 0.3);
   color: #fff;
   display: flex;
   justify-content: center;
@@ -409,7 +396,6 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
   color: black;
 }
 
-
 /***** End Section 2 *****/
 /***** Section 3 *****/
 
@@ -422,11 +408,11 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
     width: 100%;
     height: auto;
   }
-  h1,h2{
+  h1,
+  h2 {
     text-align: center;
     font-size: 1.375rem;
   }
-  
 }
 
 .More .row .Development .moro-i {
@@ -503,9 +489,7 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
   height: 100%;
   background: linear-gradient(to right, transparent, #c9fe1c77, transparent);
   z-index: 0;
-
 }
-
 
 .slider-b {
   border-top: 2px solid var(--main-color);
@@ -514,9 +498,8 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
 }
 
 .slider {
-position: relative;
-z-index: 1;
-
+  position: relative;
+  z-index: 1;
 }
 
 .slide-track {
@@ -542,8 +525,8 @@ z-index: 1;
 }
 
 .slider-2 {
-position: relative;
-z-index: 1;
+  position: relative;
+  z-index: 1;
 }
 
 .slide-track-2 {
