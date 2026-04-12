@@ -303,6 +303,7 @@ html {
 
 .card-body {
   font-family: "Chakra Petch", sans-serif;
+  pointer-events: none;
 }
 
 .Alien {
@@ -312,10 +313,10 @@ html {
   border-radius: 20px;
   padding: 10px;
   position: absolute;
-  bottom: 30px;
+  bottom: 20px;
   left: 10px;
   opacity: 0;
-  transition: 0.3s;
+  transition: 0.4s;
 }
 
 .span-1 {
@@ -327,10 +328,10 @@ html {
   padding: 5px 9px;
   width: fit-content;
   position: absolute;
-  top: 40px;
+  top: 20px;
   left: 20px;
   opacity: 0;
-  transition: 0.3s;
+  transition: 0.4s ;
 }
 .span-2 {
   font-size: 0.75rem;
@@ -341,43 +342,61 @@ html {
   padding: 5px 9px;
   width: fit-content;
   position: absolute;
-  top: 40px;
+  top: 20px;
   left: 35%;
   opacity: 0;
-  transition: 0.3s;
+  transition: 0.4s;
 }
 
 .col-lg-4:hover .Alien,
 .col-lg-4:hover .span-1,
 .col-lg-4:hover .span-2 {
   opacity: 1;
+  transform: translateY(0);
 }
 
 .Alien {
   transform: translateY(20px);
 }
 
-.col-md-4:hover .Alien {
-  transform: translateY(0);
-}
-.span-1 {
+.span-1 ,.span-2 {
   transform: translateY(-20px);
 }
 
-.col-md-4:hover .span-1 {
-  transform: translateY(0);
-}
-.span-2 {
-  transform: translateY(-20px);
-}
-
-.col-md-4:hover .span-2 {
-  transform: translateY(0);
-}
-.card-img-top {
-  border: 1px solid var(--main-color);
+.tap {
+  overflow: hidden;
+  border: none;
   border-radius: 30px;
+  position: relative;
 }
+.GAMES .carousel-item .tap::after{
+  content: "";
+  position: absolute;
+bottom: 0; 
+ width: 100%;
+  height: 50%;
+  background: #EDDD53;
+background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0.479) 50%);
+  opacity: 0;
+}
+.tap:hover::after {
+  opacity: 1;
+}
+.tap img {
+  transition: transform 0.5s ease;
+  display: block;
+}
+.col-lg-4:hover .tap img {
+  transform: scale(1.1);
+
+
+}
+.tap:hover {
+  border: 2px solid var(--main-color);
+}
+
+
+
 
 /***** End Section 2 *****/
 /***** Section 3 *****/
