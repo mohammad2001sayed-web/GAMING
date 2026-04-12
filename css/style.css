@@ -127,33 +127,6 @@ html {
   }
 }
 
-/* .my-btn {
-  position: relative;
-  border: 1px var(--main-color);
-  overflow: hidden;
-  z-index: 1;
-  transition: 0.3s;
-}
-
-.my-btn::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: -100%;
-  width: 100%;
-  height: 100%;
-  background: rgba(128, 128, 128, 0.247);
-  transition: 0.3s;
-  z-index: -1;
-}
-
-.my-btn:hover::before {
-  left: 0;
-}
-
-.my-btn:hover {
-  color: #fff;
-} */
 
 /***** vavbar *****/
 .my-nav {
@@ -162,6 +135,9 @@ html {
 }
 .my-nav .navbar-collapse .nav-item .nav-link:hover {
   color: var(--main-color);
+}
+.my-nav .nav-item .active{
+  color: var(--main-color) !important;
 }
 
 .my-nav .my-icon i {
@@ -242,7 +218,6 @@ html {
   z-index: 1;
   transition: 0.3s;
   border: 1px solid var(--main-color);
-  /* margin-left: 6px; */
 }
 
 /* الطبقة المتحركة */
@@ -369,15 +344,16 @@ html {
   border-radius: 30px;
   position: relative;
 }
-.GAMES .carousel-item .tap::after{
+.tap::after{
   content: "";
   position: absolute;
 bottom: 0; 
  width: 100%;
-  height: 50%;
+  height: 30%;
   background: #EDDD53;
 background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0.479) 50%);
   opacity: 0;
+  border-radius: 20px;
 }
 .tap:hover::after {
   opacity: 1;
@@ -445,6 +421,10 @@ background: linear-gradient( rgba(237, 221, 83, 0.484) 50%, rgba(237, 221, 83, 0
   .More .row .Development {
     width: 100%;
     height: auto;
+  }
+  h1,h2{
+    text-align: center;
+    font-size: 1.375rem;
   }
   
 }
